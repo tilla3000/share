@@ -1,0 +1,1 @@
+import{t as e}from"./DiscographyPage-Bg0fS-Kd.js";var t=e;export{t as component};

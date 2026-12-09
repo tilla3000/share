@@ -1,0 +1,1 @@
+import{t as e}from"./AboutPage-CHJR1_B2.js";var t=e;export{t as component};

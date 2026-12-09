@@ -1,0 +1,76 @@
+{
+  "tracks": [
+    {
+      "id": "006-1",
+      "title": "Track 1",
+      "artist": "Good Time Gang",
+      "genre": "Rock'n'Roll",
+      "duration_sec": 20,
+      "m4a_url": "006-1.m4a"
+    },
+    {
+      "id": "006-2",
+      "title": "Track 2",
+      "artist": "Good Time Gang",
+      "genre": "Rock'n'Roll",
+      "duration_sec": 20,
+      "m4a_url": "006-2.m4a"
+    },
+    {
+      "id": "005-1",
+      "title": "Keep Your Head Up",
+      "artist": "Tilla",
+      "genre": "Indie Rock",
+      "duration_sec": 20,
+      "m4a_url": "005-1.m4a"
+    },
+    {
+      "id": "005-2",
+      "title": "Fake",
+      "artist": "Tilla",
+      "genre": "Indie Rock",
+      "duration_sec": 20,
+      "m4a_url": "005-2.m4a"
+    },
+    {
+      "id": "004-1",
+      "title": "Track 1",
+      "artist": "Goldmouth",
+      "genre": "Stoner Pop",
+      "duration_sec": 20,
+      "m4a_url": "004-1.m4a"
+    },
+    {
+      "id": "004-2",
+      "title": "Track 2",
+      "artist": "Goldmouth",
+      "genre": "Stoner Pop",
+      "duration_sec": 20,
+      "m4a_url": "004-2.m4a"
+    },
+    {
+      "id": "001-1",
+      "title": "Track 1",
+      "artist": "Goldmouth",
+      "genre": "Stoner",
+      "duration_sec": 20,
+      "m4a_url": "001-1.m4a"
+    },
+    {
+      "id": "001-2",
+      "title": "Track 2",
+      "artist": "Goldmouth",
+      "genre": "Stoner",
+      "duration_sec": 20,
+      "m4a_url": "001-2.m4a"
+    },
+    {
+      "id": "001-3",
+      "title": "Track 3",
+      "artist": "Goldmouth",
+      "genre": "Stoner",
+      "duration_sec": 20,
+      "m4a_url": "001-3.m4a"
+    }
+  ]
+}

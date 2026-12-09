@@ -1,0 +1,1 @@
+import{I as e,t,w as n}from"./texte-ChkPZtd0.js";var r=e();function i({detail:e=!1}){let i=t();return n.preview?(0,r.jsxs)(`p`,{role:`note`,className:`amafk-card mb-8 p-4`,children:[(0,r.jsx)(`strong`,{children:i.shop.preview}),e&&(0,r.jsx)(`span`,{className:`block`,children:i.checkout.noRealData})]}):null}export{i as t};

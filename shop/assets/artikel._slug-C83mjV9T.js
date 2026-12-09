@@ -1,0 +1,1 @@
+import{I as e}from"./texte-ChkPZtd0.js";import{t}from"./index-BmyqSznD.js";import{t as n}from"./ItemDetailPage-CkgYFzHa.js";var r=e();function i(){return(0,r.jsx)(n,{item:t.useLoaderData()})}export{i as component};

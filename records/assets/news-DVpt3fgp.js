@@ -1,0 +1,1 @@
+import{t as e}from"./NewsPage-D5Q6YDt-.js";var t=e;export{t as component};

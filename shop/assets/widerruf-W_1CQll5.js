@@ -1,0 +1,1 @@
+import{r as e}from"./LegalPages-DA20r1E6.js";var t=e;export{t as component};

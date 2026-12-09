@@ -1,0 +1,1 @@
+import{t as e}from"./ContactPage-C4lNeluB.js";var t=e;export{t as component};
